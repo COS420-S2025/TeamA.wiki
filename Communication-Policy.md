@@ -3,9 +3,12 @@ Reasonable time to respond to a message:
 * Weekdays: an hour or two if @mentioned
 * Weekends: Try to answer within the day
 
-What should try to be done in person vs online In person:
+What should try to be done in person vs online 
+
+In person:
 * Sprints
 * Coding
+
 Online:
 * Planning
 * Review
