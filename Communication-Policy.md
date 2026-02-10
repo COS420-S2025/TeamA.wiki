@@ -20,3 +20,5 @@ Scheduled check-in messages sent to discord on wednesdays.
 Respond to the check-in with your current progress by end of wednesday
 
 Discord for primary video sharing and online meetings
+
+Ping someone if you want them to respond or @everyone if you want everyone to respond. 
